@@ -1,0 +1,37 @@
+
+__pycache__/
+
+*.pyc
+
+*.pyo
+
+*.pyd
+
+
+
+# 数据 & 中间结果
+
+data/
+
+part2_data/
+
+logs/
+
+checkpoints/
+
+
+
+# 大模型文件
+
+*.pt
+
+*.pth
+
+*.npz
+
+
+
+# HPG 相关
+
+*.sbatch
+

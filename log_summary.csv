@@ -1,0 +1,7 @@
+file,val_acc,mia_conf_adv,mia_logits_adv,mia_tamia_adv,trpgd_benign,trpgd_adv,attack0_benign,attack0_adv
+run_ablation_fixedT_val.log,0.8320.,0.000,0.000,-0.237,88.48,21.09,91.75,64.75
+run_baseline_val.log,0.8574.,0.286,0.370,0.280,88.48,14.26,91.00,6.00
+run_defense.log,0.7670.,0.000,0.000,0.288,88.48,29.10,92.25,47.25
+run_defense_final_test.log,0.8340.,0.000,0.000,0.289,80.86,14.45,84.00,33.75
+run_defense_fixed_mia.log,0.7880.,0.000,0.000,-0.325,43.75,19.53,84.25,15.25
+run_defense_valtune.log,0.8188.,0.000,0.000,-0.482,81.84,16.60,85.25,68.00
